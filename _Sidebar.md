@@ -1,9 +1,9 @@
 #### Vuetable
-- [Properties](Vuetable-Properties.md)
-- [Computed properties](Vuetable-Computed.md)
-- [Data](Vuetable-Data.md)
-- [Methods](Vuetable-Methods.md)
-- [Events](Vuetable-Events.md)
+- [Properties](Vuetable-Properties)
+- [Computed properties](Vuetable-Computed)
+- [Data](Vuetable-Data)
+- [Methods](Vuetable-Methods)
+- [Events](Vuetable-Events)
 
 #### VuetablePagination
 - [Properties](#)
