@@ -1,3 +1,5 @@
+## Vuetable - Properties
+
 ### # api-mode
 - type: _Boolean_
 - default: `true`
