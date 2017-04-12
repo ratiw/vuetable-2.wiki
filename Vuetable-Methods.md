@@ -1,3 +1,5 @@
+## Vuetable - Methods
+
 ### # normalizeFields
 - params: _none_
 - description
