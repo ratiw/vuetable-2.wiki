@@ -38,7 +38,7 @@
 - params: _none_
 - description
 
-  ** API Mode Only **
+  __** API Mode Only **__
 
   This method will automatically request the previous page of data from the server.
 
@@ -46,7 +46,7 @@
 - params: _none_
 - description
 
-  ** API Mode Only **
+  __** API Mode Only **__
 
   This method will automatically request the next page of data from the server.
 
@@ -55,7 +55,7 @@
   - page: _Number_
 - description
 
-  ** API Mode Only **
+  __** API Mode Only **__
 
   This method will automatically request the specified page of data from the server.
 
@@ -64,7 +64,7 @@
   - page: _String_, _Number_
 - description
 
-  ** API Mode Only **
+  __** API Mode Only **__
 
   This method will automatically request the specified page of data from the server. You can either pass in the page number, or 'prev' string for previous page, or 'next' string for next page.
 
