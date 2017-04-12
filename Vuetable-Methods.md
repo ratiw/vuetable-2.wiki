@@ -4,14 +4,22 @@
 - params: _none_
 - description
 
-  aa
+  Parse `fields` definition to field objects usable by Vuetable. This method is called automatically "once" during 
+  the `created` life cycle hook. 
+
+  If you dynamically change the `fields` prop, you will need to manually call `normalizeFields` method to properly 
+  parse the `fields` definition as Vuetable will not be able to pickup the change and will not work as expected.
 
 ### # setData
 - params: 
   - data: _Array_
 - description
 
-  aa
+  You can use this method to manually set the data that Vuetable will be used for table rendering instead of requesting 
+  data from the server.
+
+  > __Note__
+  > The method will automatically set `api-mode` to `false`.
 
 ### # transform
 - params: 
