@@ -5,10 +5,10 @@
 - Methods
 - Events
 
-<details>
 #### VuetablePagination
-- Properties
-- Computed properties
+<details>
+- [Properties](#)
+- [Computed properties](#)
 - Data
 - Methods
 - Events
