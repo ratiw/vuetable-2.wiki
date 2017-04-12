@@ -6,13 +6,11 @@
 - Events
 
 #### VuetablePagination
-<details>
 - [Properties](#)
 - [Computed properties](#)
 - Data
 - Methods
 - Events
-</details>
 
 #### VuetablePaginationMixin
 - Properties
