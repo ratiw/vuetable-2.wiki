@@ -1,3 +1,5 @@
+## Vuetable - Events
+
 ### # vuetable:row-changed
 - payload:
   - dataItem: _Object_
