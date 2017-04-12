@@ -1,11 +1,16 @@
-### Vuetable
+#### Vuetable
+- Properties
+- Computed properties
+- Data
+- Methods
+- Events
 
-### VuetablePagination
+#### VuetablePagination
 
-### VuetablePaginationMixin
+#### VuetablePaginationMixin
 
-### VuetablePaginationDropdown
+#### VuetablePaginationDropdown
 
-### VuetablePaginationInfo
+#### VuetablePaginationInfo
 
-### VuetablePaginationInfoMixin
+#### VuetablePaginationInfoMixin
