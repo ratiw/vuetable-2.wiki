@@ -1,3 +1,5 @@
+## Vuetable - Computed Properties
+
 ### # useDetailRow
 - return: _Boolean_
 - description
