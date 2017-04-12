@@ -1,3 +1,5 @@
+## Vuetable - Data
+
 ### # eventPrefix
 - type: _String_
 - default: `vuetable:`
