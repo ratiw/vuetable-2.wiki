@@ -27,89 +27,115 @@
 - must return: _Array_
 - description
 
-  aa
+  In case, the data returned from the server is not in the format that Vuetable expected, you can define `transform` method on the main Vue instance
+  and Vuetable will automatically called it with the data from the server.
+
+  The `transform` method must return the array of data that Vuetable expected.
+
+  See also: Data Format (JSON)
 
 ### # gotoPreviousPage
 - params: _none_
 - description
 
-  aa
+  ** API Mode Only **
+
+  This method will automatically request the previous page of data from the server.
 
 ### # gotoNextPage
 - params: _none_
 - description
 
-  aa
+  ** API Mode Only **
+
+  This method will automatically request the next page of data from the server.
 
 ### # gotoPage
 - params: 
   - page: _Number_
 - description
 
-  aa
+  ** API Mode Only **
+
+  This method will automatically request the specified page of data from the server.
 
 ### # changePage
 - params:
   - page: _String_, _Number_
+- description
+
+  ** API Mode Only **
+
+  This method will automatically request the specified page of data from the server. You can either pass in the page number, or 'prev' string for previous page, or 'next' string for next page.
 
 ### # isVisibleDetailRow
 - params: 
-  - rowId: _Number_
+  - rowId: _RowIdentifier_
 - description
 
-  aa
+  Determine if the detail row of the given row identifier is marked as visible.
+
+  See also: [Row Identifier](Row-Identifier)
 
 ### # showDetailRow
 - params: 
-  - rowId: _Number_
+  - rowId: _RowIdentifier_
 - description
 
-  aa
+  Force displaying the detail row of the given row.
+
+  See also: [Row Identifier](Row-Identifier)
 
 ### # hideDetailRow
 - params: 
-  - rowId: _Number_
+  - rowId: _RowIdentifier_
 - description
 
-  aa
+  Force hiding the detail row of the given row.
+
+  See also: [Row Identifier](Row-Identifier)
 
 ### # toggleDetailRow
 - params: 
-  - rowId: _Number_
+  - rowId: _RowIdentifier_
 - description
 
-  aa
+  Toggle the display of the detail row of the given row.
+
+  See also: [Row Identifier](Row-Identifier)
 
 ### # showField
 - params: 
   - index: _Number_
 - description
 
-  aa
+  Force displaying the specified field.
 
 ### # hideField
 - params: 
   - index: _Number_
 - description
 
-  aa
+  Force hiding the specified field.
 
 ### # toggleField
 - params: 
   - index: _Number_
 - description
 
-  aa
+  Toggle display of the specified field.
 
 ### # reload
 - params: _none_
 - description
 
-  aa
+  Force Vuetable to reload the data from the server using the current value of parameters. However, the page number will not be reset.
 
 ### # refresh
 - params: _none_
 - description
 
-  aa
+  Force Vuetable to reload the data from the server and the page number will be reset to 1. It's the same as using goto-page page event to load page 1.
+
+
 
