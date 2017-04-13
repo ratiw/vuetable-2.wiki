@@ -1,0 +1,5 @@
+## VuetablePagination
+
+### Uses
+- VuetablePaginationMixin
+
