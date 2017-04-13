@@ -2,7 +2,7 @@
 
 ### # vuetable:row-changed
 - payload:
-  - dataItem: `Object` -- the current data item
+  - dataItem: _Object_ -- the current data item
 - description
 
   This event will be fired when Vuetable loops through the data during table row rendering. This will be useful if you want to do some processing with the data, e.g. summing up the values.
@@ -13,8 +13,8 @@
 
 ### # vuetable:row-clicked
 - payload:
-  - dataItem: `Object` -- the current data item
-  - event: `Event` -- the MouseObject event
+  - dataItem: _Object_ -- the current data item
+  - event: _Event_ -- the MouseObject event
 - description
 
   This event will be fired when the user clicked on any column in the row. You can use the pass-in event object to target the DOM element that you want to manipulate. The pass-in data item argument is the actual data that Vuetable received from the server and it is reactived. Which means if you changed its value, the data displayed in the table will also be changed.
@@ -23,8 +23,8 @@
 
 ### # vuetable:row-dblclicked
 - payload:
-  - dataItem: `Object` -- the current data item
-  - event: `Event` -- the MouseObject event
+  - dataItem: _Object_ -- the current data item
+  - event: _Event_ -- the MouseObject event
 - description
 
   This event will be fired when the user "double-clicked" on any column in the row. You can use the pass-in event object to target the DOM element that you want to manipulate. The pass-in data item argument is the actual data that Vuetable received from the server and it is reactived. Which means if you changed its value, the data displayed in the table will also be changed.
@@ -33,9 +33,9 @@
 
 ### # vuetable:cell-clicked
 - payload:
-  - dataItem: `Object` -- the current data item
-  - field: `Object` -- the field object that causes this event
-  - event: `Event` -- the MouseObject event
+  - dataItem: _Object_ -- the current data item
+  - field: _Object_ -- the field object that causes this event
+  - event: _Event_ -- the MouseObject event
 - description
 
   This event will be fired when a cell in the tabel body has been clicked.
@@ -44,17 +44,17 @@
 
 ### # vuetable:cell-dblclicked
 - payload:
-  - dataItem: `Object` -- the current data item
-  - field: `Object` -- the field object that causes this event
-  - event: `Event` -- the MouseObject event
+  - dataItem: _Object_ -- the current data item
+  - field: _Object_ -- the field object that causes this event
+  - event: _Event_ -- the MouseObject event
 - description
 
   This event will be fired when a cell in the table body has been double-clicked.
 
 ### # vuetable:detail-row-clicked
 - payload:
-  - dataItem: `Object` -- the current data item
-  - event: `Event` -- the MouseObject event
+  - dataItem: _Object_ -- the current data item
+  - event: _Event_ -- the MouseObject event
 - description
 
   This event will be fired when an area of detail row has been clicked.
@@ -67,14 +67,14 @@
 
 ### # vuetable:load-success
 - payload:
-  - response: `Object` -- the response returned from the server
+  - response: _Object_ -- the response returned from the server
 - description
 
   This event will be fired when the data was successfully loaded from the server.
 
 ### # vuetable:load-error
 - payload:
-  - response: `Object` -- the response returned from the server
+  - response: _Object_ -- the response returned from the server
 - description
 
   This event will be fired when up the data cannot be retrieved from the server or the server responses with an error.
@@ -89,29 +89,29 @@
 
 ### # vuetable:pagination-data
 - payload:
-  - tablePagination: `Object` -- pagination information
+  - tablePagination: _Object_ -- pagination information
 - description
 
   This event will be fired when the data has sucessfully been retrieved from the server and there is pagination information available.
 
 ### # vuetable:initialized
 - payload:
-  - tableFields: `Array` -- the normalized fields definition
+  - tableFields: _Array_ -- the normalized fields definition
 - description
 
   This event will be fired after the fields definition have been normalized during the `created` lifecycle hook.
 
 ### # vuetable:checkbox-toggled
 - payload:
-  - `{Boolean} isChecked` -- the state of the checkbox
-  - `{Object} dataItem` -- the current data item
+  - isChecked: _Boolean_ -- the state of the checkbox
+  - dataItem: _Object_ -- the current data item
 - description
 
   This event will be fired whenever the checkbox has been toggled.
 
 ### # vuetable:checkbox-toggled-all
 - payload:
-  - `{Boolean} isChecked` -- the state of the checkbox
+  - isChecked: _Boolean_ -- the state of the checkbox
 - description
 
   This event will be fired when the select-all checkbox has been toggled.
