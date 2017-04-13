@@ -1,3 +1,6 @@
+#### [Fields Definition](Fields-Definition)
+#### [Row Identifier](Row-Identifier)
+
 #### Vuetable
 - [Properties](Vuetable-Properties)
 - [Computed properties](Vuetable-Computed)
