@@ -21,7 +21,7 @@ If you would like to display the sequence number of the records based on the pag
  
 The generated HTML output will be like this
 ```html
-<th>
+<th class="vuetable-th-sequence">
     ...
 </th>
 
