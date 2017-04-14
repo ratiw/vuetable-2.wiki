@@ -49,9 +49,9 @@ See also: [`css`]()
 
 #### # __checkbox
 
-- Events emitted
-    - `vuetable:checkbox-toggled` when the user check/uncheck the checkbox in each row
-    - `vuetable:checkbox-toggled-all` when the user check/uncheck the checkbox on the table header
+Events emitted
+- `vuetable:checkbox-toggled` -- when the user check/uncheck the checkbox in each row
+- `vuetable:checkbox-toggled-all` -- when the user check/uncheck the checkbox on the table header
 
 The `__checkbox` special field will display checkbox column for each row and also on the header row to allow select/unselect all functionality.
 
