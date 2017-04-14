@@ -3,8 +3,8 @@
 Special fields are predefined field for specific purpose and their names are always started with double underscore characters `__`. 
 
 Vuetable currently have the following special fields
-- [__sequence]()
-- [__handle]()
+- [__sequence](Vuetable-Special-Fields#-__sequence)
+- [__handle](#-__handle)
 - [__checkbox]()
 - [__component]()
 - [__slot]()
