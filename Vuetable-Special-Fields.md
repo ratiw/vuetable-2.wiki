@@ -91,6 +91,14 @@ See also:
 
 The `__component` special field allow you to create a component to handle the display of the row data as you want.
 
+`<name>` is the name of the component registered globally using `Vue.component` that will be used to handle the rendering of the column data.
+
+Vuetable will pass 3 props to the component
+- `row-data` -- the data of the current row being rendered
+- `row-index` -- the current row index 
+- `row-field` -- the current `sortField` in field definition
+
+You can see a sample use of `__component` special field in the [Vuetable-2 Tutorial -- Using special fields](https://github.com/ratiw/vuetable-2-tutorial/blob/master/doc/lesson-11.md)
 
 The generated HTML output will be like this
 ```html
@@ -103,3 +111,27 @@ The generated HTML output will be like this
 </td>
 ```
 
+
+#### # __slot:&lt;name>
+
+The `__slot` special field allows you to use Vue's scoped slot inside Vuetable.
+
+> [Scoped Slots](https://vuejs.org/v2/guide/components.html#Scoped-Slots) is availble in Vue 2.1.0 onward. Please make sure you use at least the specified version of Vue.js.
+
+Vuetable will pass 3 props to the slot
+- `row-data` -- the data of the current row being rendered
+- `row-index` -- the current row index 
+- `row-field` -- the current `sortField` in field definition
+
+You can see a sample use of `__slot` special field in the [Vuetable-2 Tutorial -- Using special fields](https://github.com/ratiw/vuetable-2-tutorial/blob/master/doc/lesson-11.md)
+
+The generated HTML output will be like this
+```html
+<th class="vuetable-th-slot-[field-name]">
+    ...
+</th>
+...
+<td class="vuetable-slot">
+    ...
+</td>
+```
