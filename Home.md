@@ -1,1 +1,2 @@
-Welcome to the vuetable-2 wiki!
+## Vuetable-2 : datatable simplify!
+

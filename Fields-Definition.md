@@ -94,9 +94,9 @@ The css class you would like to apply for the title of this field.
 
 The css class you would like to apply for the data of this field.
 
-### # callback
+### # callback 
 
-The name of the callback function to be called to allow any transformation of the value
+The name of the callback function to be called to allow formatting of the value
 to be displayed. See [Callback](https://github.com/ratiw/vue-table/wiki/Callbacks) section for more info.
 
 ### # visible
