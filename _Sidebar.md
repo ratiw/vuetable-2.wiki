@@ -2,6 +2,12 @@
 - [Fields Definition](Fields-Definition)
 - [Special Fields](#)
 - [Row Identifier](Row-Identifier)
+- [Callback / Formatter]()
+- [Detail Row]()
+- [Data Format (JSON)]()
+- [CSS Styling]()
+- [Sorting, Pagins, and Page Sizing](#)
+- [Appending Parameters to Query String]()
 
 ### Components API
 - Vuetable
