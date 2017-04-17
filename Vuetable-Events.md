@@ -116,3 +116,8 @@
 
   This event will be fired when the select-all checkbox has been toggled.
 
+### # vuetable:data-reset
+- payload: _none_
+- description
+
+  This event will be fired as a result from calling `resetData` method to clear in `tableData` and `tablePagination`. 
