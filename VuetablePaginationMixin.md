@@ -85,6 +85,12 @@ description
   
   description
 
+#### # resetData
+- params: _none_
+- description
+
+  This method will set `tablePagination` to null.
+
 ### Events
 
 #### # vuetable-pagination:change-page
@@ -92,5 +98,4 @@ description
   - page: _Number_, _String_
   
   description:
-  
   
