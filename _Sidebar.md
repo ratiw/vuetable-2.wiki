@@ -8,6 +8,8 @@
 - [CSS Styling]()
 - [Sorting, Pagins, and Page Sizing](#)
 - [Appending Parameters to Query String]()
+- [Tutorial](https://github.com/ratiw/vuetable-2-tutorial)
+- [FAQ](FAQ)
 
 ### Components API
 - Vuetable
