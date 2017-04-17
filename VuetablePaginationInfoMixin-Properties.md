@@ -38,7 +38,12 @@ _None_
 
 ### Methods
 
-_None_
+#### # resetData
+- params: _none_
+- description
+
+  This method will set `tablePagination` to null.
+
 
 ### Events
 
