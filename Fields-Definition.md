@@ -86,6 +86,16 @@ with the `sort=<sortField>` query string appended.
 If you would like to specify the title yourself, you can put it in here. Otherwise, `vuetable`
 will use the `name` option instead.
 
+You can even put the icon class in the title, see example below
+```javascript
+//.. example using Semantic UI icon class
+{
+  name: 'birthdate',
+  title: '<i class="orange birthday icon"></i> Birthdate'
+}
+//
+```
+
 ### # titleClass
 
 The css class you would like to apply for the title of this field.
