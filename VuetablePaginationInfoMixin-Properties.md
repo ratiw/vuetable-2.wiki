@@ -30,13 +30,27 @@
 
 ### Data
 
-_None_
+#### # tablePagination
+- type: _Object_
+- default: `null`
+
 
 ### Computed
 
-_None_
+#### # paginationInfo
+- params: _none_
+- return: _String_
+
+  aa
 
 ### Methods
+
+#### # setPaginationData
+- params:
+  - tablePagination: _Object_
+- description
+
+  This method will set pagination data using the given parameter.  
 
 #### # resetData
 - params: _none_
