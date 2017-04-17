@@ -9,21 +9,15 @@ _None_
 
 ### Computed
 
-#### # paginationInfo
-- params: _none_
-- return: _String_
+_None_
 
 ### Data
 
-#### # tablePagination
-- type: _Object_
-- default: `null`
+_None_
 
 ### Methods
 
-#### # setPaginationData
-- params:
-  - tablePagination: _Object_
+_None_
 
 ### Events
 
