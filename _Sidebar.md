@@ -6,9 +6,10 @@
 - [Special Fields](Special-Fields)
 - [Row Identifier](Row-Identifier)
 - [Data Format (JSON)](Data-Format-(JSON))
+- [Sorting, Paging, and Page Sizing via Query String](#)
+- [Pagination](#)
 - [Detail Row](#)
 - [CSS Styling](#)
-- [Sorting, Paging, and Page Sizing via Query String](#)
 - [Tutorial](https://github.com/ratiw/vuetable-2-tutorial/blob/master/doc/README.md)
 - [FAQ](FAQ)
 
