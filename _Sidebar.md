@@ -8,8 +8,7 @@
 - [Data Format (JSON)](Data-Format-(JSON))
 - [Detail Row](#)
 - [CSS Styling](#)
-- [Sorting, Paging, and Page Sizing](#)
-- [Appending Parameters to Query String](#)
+- [Sorting, Paging, and Page Sizing via Query String](#)
 - [Tutorial](https://github.com/ratiw/vuetable-2-tutorial/blob/master/doc/README.md)
 - [FAQ](FAQ)
 
