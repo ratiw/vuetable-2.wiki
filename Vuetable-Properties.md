@@ -15,7 +15,8 @@
   > Setting `api-mode` to `false` is not recommended. It will not scale well when you have to handle a large dataset
   > yourself instead of letting database manager handles it for you. 
 
-### # api-url
+### # api-url 
+- works in `api-mode` only
 - type: _String_
 - default: `''` _(empty string)_
 - description
@@ -23,19 +24,14 @@
   The URL of the api endpoint that Vuetable will interact with. If the API supports sorting, filtering, pagination of the data, 
   Vuetable can automatically append appropriate information to the server via query string.
   
-  > __Note__  
-  > The prop only works when `api-mode` is `true`.
-
 ### # append-params
+- works in `api-mode` only
 - type: _Object_
 - default: `{}` _(empty object)_
 - description
 
   Additional parameters that Vuetable should append to the query string when requesting data from the server. 
   
-  > __Note__  
-  > The prop only works when `api-mode` is `true`.
-
   See also: [Appending Other Parameters to the Query String](#)
 
 ### # css
@@ -69,6 +65,7 @@
   > The prop only works when `api-mode` is `false`.
 
 ### # data-path
+- works in `api-mode` only
 - type: _String_
 - default: `data`
 - description
@@ -76,9 +73,6 @@
   The path inside the data structure that actually contains the data. If the data is at the root of the structure, set 
   this prop to empty string, e.g. `data-path=""`.
   
-  > __Note__  
-  > The prop only works when `api-mode` is `true`.
-
 ### # detail-row-component
 - type: _String_
 - default: `''` _(empty string)_
@@ -102,6 +96,7 @@
   Array of field definition that Vuetable will be used to map to the data structure in order to render the table for presentation.
 
 ### # http-options
+- works in `api-mode` only
 - type: _Object_
 - default: `{}` _(empty object)_
 - description
@@ -109,19 +104,14 @@
   Allow passing additional options to the server during AJAX call. Internally, Vuetable uses [`axios`](https://github.com/mzabriskie/axios)
   to handle AJAX request.
   
-  > __Note__  
-  > The prop only works when `api-mode` is `true`.
-
 ### # load-on-start
+- works in `api-mode` only
 - type: _Boolean_
 - default: `true`
 - required: _true_
 - description
 
   Whether Vuetable should immediately load the data from the server. 
-
-  > __Note__  
-  > The prop only works when `api-mode` is `true`.
 
 ### # min-rows
 - type: _Number_
@@ -137,16 +127,15 @@
   > The prop only works when `api-mode` is `false`.
 
 ### # multi-sort
+- works in `api-mode` only
 - type: _Boolean_
 - default: `false`
 - description
 
   Enable multiple sort columns interaction.
 
-  > __Note__  
-  > The prop only works when `api-mode` is `true`.
-
 ### # multi-sort-key
+- works in `api-mode` only
 - type: _String_
 - default: `alt`
 - possible values: `alt`, `ctrl`, `shift`, `meta`
@@ -154,10 +143,8 @@
 
   The key to trigger sort colum adding/subtracting when multi-sort is enabled.
 
-  > __Note__  
-  > The prop only works when `api-mode` is `true`.
-
 ### # pagination-path 
+- works in `api-mode` only
 - type: _String_
 - default: `links.pagination`
 - description
@@ -166,20 +153,16 @@
   does not have pagination information, you should set the prop to empty string, e.g. `pagination-path=""`, to suppress
   Vuetable warning.
   
-  > __Note__  
-  > The prop only works when `api-mode` is `true`.
-
 ### # per-page
+- works in `api-mode` only
 - type: _Number_
 - default: `10`
 - description
 
   The number of data to be requested per page.
 
-  > __Note__  
-  > The prop only works when `api-mode` is `true`.
-
 ### # query-params
+- works in `api-mode` only
 - type: _Object_
 - default: 
   ```
@@ -194,9 +177,6 @@
   The text to be used as keys in query string that will be sent to the server. If your API endpoint uses different keys, you can 
   specified them via this prop.
   
-  > __Note__  
-  > The prop only works when `api-mode` is `true`.
-
   See also: [Sorting, Paging, and Page Sizing of Data](#)
   
 ### # row-class
@@ -210,14 +190,12 @@
   and row index to it. Vuetable will then use the returned string from the given method as CSS class for that row.
   
 ### # sort-order
+- works in `api-mode` only
 - type: _Array_
 - default: `[]` _(empty array)_
 - description
 
   The default sort order that Vuetable should use when requesting the data from server.
-
-  > __Note__  
-  > The prop only works when `api-mode` is `true`.
 
 ### # track-by
 - type: _String_
