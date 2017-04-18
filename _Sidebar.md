@@ -1,4 +1,6 @@
 ### [Table of Contents](Home)
+
+### Vuetable
 - [Fields Definition](Fields-Definition)
 - [Callback / Formatter](Callbacks)
 - [Special Fields](Special-Fields)
