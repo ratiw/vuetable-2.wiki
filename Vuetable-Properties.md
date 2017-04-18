@@ -9,11 +9,11 @@
   supply your own data instead of automatically requesting the data from server, you have to set `api-mode` to `false`. Then, pass 
   the data via `data` prop.
 
-  Please not that disabling `api-mode` (by setting it to `false`) will also **disable** pagination, sorting, and filtering functions.
+  Please note that disabling `api-mode` (by setting it to `false`) will also **disable** pagination, sorting, and filtering functions.
 
   > __Note__  
   > Setting `api-mode` to `false` is not recommended. It will not scale well when you have to handle a large dataset
-  > yourself instead of letting database manager handles it for you. This functionality is provided to 
+  > yourself instead of letting database manager handles it for you. 
 
 ### # api-url
 - type: _String_
