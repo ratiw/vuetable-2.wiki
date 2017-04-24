@@ -5,7 +5,7 @@
 #### # css
 - type: _Object_
 - default: 
-  ```
+  ```javascript
   {
     wrapperClass: 'ui right floated pagination menu',
     activeClass: 'active large',
