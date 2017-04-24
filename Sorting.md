@@ -1,71 +1,86 @@
-`vuetable` is a component that helps convert the raw (JSON) data returned from the server
-into a nicely formatted table.
+# Sorting
 
-It also handles the interaction with the user and request new data when its display states
-changed without you having to do anything. This includes sorting, paging, and filtering of
-data to be displayed.
+> __Note__  
+> This works in ApiMode only!
 
-Hoever, it doesn't do any real operation on sorting, paging, or filtering, but using the
-available configuration information to make the view shows appropriate states.
+If your API endpoint supports sorting, Vuetable can also automatically interact with it when you specify which column in the data is sortable.
 
-`vuetable` will pass through those information via query string to the server for it
-to process and returns back the processed JSON data.
+To specify that a particular column is sortable, you add `sortField` option to the field definition of that column.
 
-For sorting, it will pass `sort=` on the query string. The value of the sort key
-will be constructed from the `sortOrder.sortField` and `sortOrder.direction`, separated
-by `|` character. Or, you can override it to suit your backend api requirements. Please
-see below section for more info.
-
-For paging, `vuetable` will pass `page=` on the query string. The value of the page key
-is from `currentPage` property.
-
-For page size, `vuetable` will pass `per_page=` on the query string. The default value of the page size is 10, but you can override this by specifying the value via `per-page` property.
-
-If you are using different keys for this purpose, you can specify them via `query-params`
-property like so:
-```html
-	<div id="app">
-	    <vuetable
-	        api-url="/api/users"
-	        :fields="columns"
-	        :query-params="{ sort: 'sortorder', page: 'pageNo', perPage: 'pagesize'}"
-	    ></vuetable>
-    </div>
+```javascript
+{
+  name: 'email',
+  sortField: 'email'  
+}
 ```
 
-### Multi-column Sorting
+The sortable column will be rendered with `.sortable` CSS class in the `<th>` and it will respond to the click to toggle between 
+- setting the column as sort order if it was not the current sort order.
+- toggle between ascending and descending if it is the current sort order.
 
-Multi-column sorting state can be enabled by setting `multi-sort` prop value to `true`. Then the user can use
-Alt+Click (Option+Click on mac) to work with multi-column sorting feature. If you would like to use other key
-than the `alt`, use `multi-column-key` prop to specify one of the following value
-- `alt` -- Alt / Option
-- `ctrl` -- Ctrl / Control
-- `meta` -- Window / Command
-- `shift` -- Shift
+What it does is Vuetable will send a new request to the server endpoint with `sort` parameter specifying which `sortOrder.field` and which `sortOrder.direction` it expects from the server. 
+
+Here is the sample sort parameter in the query string.
+```json
+  http://api.example.com/users?sort=email|asc
+```
+where, `sort=email|asc` is the `sort` parameter constructed from the default sort order field `email` and the defualt sort direction `asc`. They are concatenated by a pipe character (`|`).
+
+If your API endpoint uses different construct, you can override this behavior by supplying your own function to construct the sort parameter. See below for more info.
 
 ### Initial Sorting Order
 
 To provide initial sorting order, use `sort-order` prop to specify the default sorting column.
 
-### Sort Query String
+```html
+<vuetable
+  //...
+  :sort-order="sortOrder"
+></vuetable>
+```
+```javascript
+new Vue({
+  //...
+  data: {
+    //...
+    sortOrder: [
+      {
+        field: 'email',
+        direction: 'asc'
+      }
+    ]
+  }
+})
+```
 
-You can override how the sort query string is constructed by defining a method named 'getSortParam()' in your main
-vue instance. When `vuetable` needs to make a request to the server, it will first check if this method is existed
-in its parent. If so, it will call this method, passing `sortOrder` prop to it, and will use whatever returned from
-the method to build the `sort` query string to be sent to the server.
+### Multi-column Sorting
+
+Multi-column sorting can be enabled by setting `multi-sort` prop value to `true`. 
+
+Once enabled, the user can use Alt+Click (Option+Click on mac) to work with multi-column sorting feature. If you would like to use other key than the `alt`, use `multi-sort-key` prop to specify one of the following value
+- `alt` -- Alt / Option
+- `ctrl` -- Ctrl / Control
+- `meta` -- Window / Command
+- `shift` -- Shift
+
+### Overriding the Sort Query String
+
+You can override how the sort parameter in the  query string is constructed by defining a method named 'getSortParam()' in your main vue instance. 
+
+When Vuetable needs to make a request to the server, it will first check if this method is existed in its parent. If so, it will call this method, passing `sortOrder` prop to it, and will use whatever returned from the method to build the `sort` query string to be sent to the server.
 
 ```javascript
-    // If
-    //      sortOrder = [
-    //          { field: "gender", direction: "desc"},
-    //          { field: "name", direction: "asc"},
-    //      ]
-    // This will return
-    //      '-gender,name'
-    //
-    getSortParam: function(sortOrder) {
-        return sortOrder.map(function(sort) {
-            return (sort.direction === 'desc' ? '+' : '') + sort.field
-        }).join(',')
-    }
+// If
+//      sortOrder = [
+//          { field: "gender", direction: "desc"},
+//          { field: "name", direction: "asc"},
+//      ]
+// This will return
+//      '-gender,name'
+//
+getSortParam: function(sortOrder) {
+  return sortOrder.map(function(sort) {
+    return (sort.direction === 'desc' ? '+' : '') + sort.field
+  }).join(',')
+}
 ```
