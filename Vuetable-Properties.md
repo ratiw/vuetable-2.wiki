@@ -178,7 +178,38 @@
   specified them via this prop.
   
   See also: [Sorting, Paging, and Page Sizing of Data](#)
-  
+
+### # render-icon
+- type: _Function_
+- default: `null`
+- description
+
+  By default, Vuetable uses `<i>` tag to render icon according to Semantic UI CSS. But you can override this by providing your own icon rendering callback function via this `render-icon` property.
+
+  The following icon rendering in Vuetable will use this provided callback instead of the default one if provided.
+  - sort icon on the table header `<th>`
+  - handle icon of the table column `<td>`
+
+  The callback will receive two parameters.
+  1) the array of CSS `classes`
+  2) the optional string `options` expected to be appended to the tag
+
+  See example below:
+  ```vue
+  <vuetable
+    //...
+    :render-icon='renderBootstrapIcon'
+  ></vuetable>
+  ```
+  ```javascript
+  //...
+  methods: {
+    renderBootstrapIcon (classes, options) {
+      return `<span class="${classes.join(' ')}" ${options}></span>`
+    }
+  }
+  ```
+
 ### # row-class
 - type: _String_, _Function_
 - default: `''` _(empty string)_

@@ -21,37 +21,12 @@
     + [Methods](Vuetable-Methods)
     + [Events](Vuetable-Events)
 
-- VuetablePagination
-    + [Properties](#)
-    + [Computed properties](#)
-    + [Data](#)
-    + [Methods](#)
-    + [Events](#)
+- [VuetablePagination](VuetablePagination)
 
-- VuetablePaginationMixin
-    + [Properties](#)
-    + [Computed properties](#)
-    + [Data](#)
-    + [Methods](#)
-    + [Events](#)
+- [VuetablePaginationMixin](VuetablePaginationMixin)
 
-- VuetablePaginationDropdown
-    + [Properties](#)
-    + [Computed properties](#)
-    + [Data](#)
-    + [Methods](#)
-    + [Events](#)
+- [VuetablePaginationDropdown](VuetablePaginationDropdown)
 
-- VuetablePaginationInfo
-    + [Properties](#)
-    + [Computed properties](#)
-    + [Data](#)
-    + [Methods](#)
-    + [Events](#)
+- [VuetablePaginationInfo](VuetablePaginationInfo)
 
-- VuetablePaginationInfoMixin
-    + [Properties](#)
-    + [Computed properties](#)
-    + [Data](#)
-    + [Methods](#)
-    + [Events](#)
+- [VuetablePaginationInfoMixin](VuetablePaginationInfoMixin)
