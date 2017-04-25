@@ -1,3 +1,3 @@
 ## Vuetable-2 : datatable simplify!
 
-_Still Working in Progress_
+_Still Work in Progress_ 
