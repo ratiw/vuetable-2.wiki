@@ -2,25 +2,25 @@
 
 - [api-mode](#api-mode)
 - [api-url](#api-url)
-- [append-params](#append-params)
-- [css](#css)
+- [fields](#fields)
 - [data](#data)
 - [data-path](#data-path)
-- [detail-row-component](#detail-row-component)
-- [detail-row-transition](#detail-row-transition)
-- [fields](#fields)
-- [http-options](#http-options)
+- [pagination-path](#pagination-path)
 - [load-on-start](#load-on-start)
-- [min-rows](#min-rows)
+- [append-params](#append-params)
+- [query-params](#query-params)
+- [http-options](#http-options)
+- [track-by](#track-by)
+- [sort-order](#sort-order)
 - [multi-sort](#multi-sort)
 - [multi-sort-key](#multi-sort-key)
-- [pagination-path](#pagination-path)
 - [per-page](#per-page)
-- [query-params](#query-params)
+- [css](#css)
 - [render-icon](#render-icon)
+- [min-rows](#min-rows)
 - [row-class](#row-class)
-- [sort-order](#sort-order)
-- [track-by](#track-by)
+- [detail-row-component](#detail-row-component)
+- [detail-row-transition](#detail-row-transition)
 
 ### # api-mode
 - type: _Boolean_
@@ -46,35 +46,13 @@
   The URL of the api endpoint that Vuetable will interact with. If the API supports sorting, filtering, pagination of the data, 
   Vuetable can automatically append appropriate information to the server via query string.
   
-### # append-params
-- works in `api-mode` only
-- type: _Object_
-- default: `{}` _(empty object)_
+### # fields
+- type: _Array_
+- default: _none_
+- required: _true_
 - description
 
-  Additional parameters that Vuetable should append to the query string when requesting data from the server. 
-  
-  See also: [Appending Other Parameters to the Query String](#)
-
-### # css
-- type: _Object_
-- default: 
-  ```
-  {
-    tableClass: 'ui blue selectable celled stackable attached table',
-    loadingClass: 'loading',
-    ascendingIcon: 'blue chevron up icon',
-    descendingIcon: 'blue chevron down icon',
-    detailRowClass: 'vuetable-detail-row',
-    sortHandleIcon: 'grey sidebar icon'
-  }
-  ```
-- description
-
-  This is where you should override the CSS classes that Vuetable uses to render HTML table that should help you style the table
-  to your needs.
-
-  See also: [CSS Styling](#)
+  Array of field definition that Vuetable will be used to map to the data structure in order to render the table for presentation.
 
 ### # data
 - type: _Array_
@@ -95,76 +73,6 @@
   The path inside the data structure that actually contains the data. If the data is at the root of the structure, set 
   this prop to empty string, e.g. `data-path=""`.
   
-### # detail-row-component
-- type: _String_
-- default: `''` _(empty string)_
-- description
-
-  A component name to be used as the content of detail row to be displayed underneath the current row.
-
-### # detail-row-transition
-- type: _String_
-- default: `''` _(empty string)_
-- description
-
-  The CSS class to apply to detail row during transition.
-
-### # fields
-- type: _Array_
-- default: _none_
-- required: _true_
-- description
-
-  Array of field definition that Vuetable will be used to map to the data structure in order to render the table for presentation.
-
-### # http-options
-- works in `api-mode` only
-- type: _Object_
-- default: `{}` _(empty object)_
-- description
-
-  Allow passing additional options to the server during AJAX call. Internally, Vuetable uses [`axios`](https://github.com/mzabriskie/axios)
-  to handle AJAX request.
-  
-### # load-on-start
-- works in `api-mode` only
-- type: _Boolean_
-- default: `true`
-- required: _true_
-- description
-
-  Whether Vuetable should immediately load the data from the server. 
-
-### # min-rows
-- type: _Number_
-- default: `0`
-- description
-
-  The minimum number of rows that should be displayed when rendering the table.
-  
-  If the number of row available is less than the number specified in `min-rows` prop, Vuetable will render empty table rows to 
-  satisfy that minimum rows.
-
-  > __Note__  
-  > The prop only works when `api-mode` is `false`.
-
-### # multi-sort
-- works in `api-mode` only
-- type: _Boolean_
-- default: `false`
-- description
-
-  Enable multiple sort columns interaction.
-
-### # multi-sort-key
-- works in `api-mode` only
-- type: _String_
-- default: `alt`
-- possible values: `alt`, `ctrl`, `shift`, `meta`
-- description
-
-  The key to trigger sort colum adding/subtracting when multi-sort is enabled.
-
 ### # pagination-path 
 - works in `api-mode` only
 - type: _String_
@@ -175,13 +83,24 @@
   does not have pagination information, you should set the prop to empty string, e.g. `pagination-path=""`, to suppress
   Vuetable warning.
   
-### # per-page
+### # load-on-start
 - works in `api-mode` only
-- type: _Number_
-- default: `10`
+- type: _Boolean_
+- default: `true`
+- required: _true_
 - description
 
-  The number of data to be requested per page.
+  Whether Vuetable should immediately load the data from the server. 
+
+### # append-params
+- works in `api-mode` only
+- type: _Object_
+- default: `{}` _(empty object)_
+- description
+
+  Additional parameters that Vuetable should append to the query string when requesting data from the server. 
+  
+  See also: [Appending Other Parameters to the Query String](#)
 
 ### # query-params
 - works in `api-mode` only
@@ -200,6 +119,85 @@
   specified them via this prop.
   
   See also: [Sorting, Paging, and Page Sizing of Data](#)
+
+### # http-options
+- works in `api-mode` only
+- type: _Object_
+- default: `{}` _(empty object)_
+- description
+
+  Allow passing additional options to the server during AJAX call. Internally, Vuetable uses [`axios`](https://github.com/mzabriskie/axios)
+  to handle AJAX request.
+  
+### # track-by
+- type: _String_
+- default: `id`
+- description
+
+  The key that uses to unqiuely identified each row in the data array to help track the state of detail row and checkbox 
+  features of Vuetable. This is necessary for the detail row and checkbox features to function correctly.
+  
+  For detail row feature, whenever the user click to expand the detail row, Vuetable will insert the `id` of that row into
+  its internal array (`visibleDetailRows`). And when that detail row is hidden, the `id` of that detail row is removed from
+  the array.
+  
+  For checkbox feature, when the user select (checked) a row, Vuetable will insert the `id` of the row into its internal 
+  array (`selectedTo`). And when that row is unselected (unchecked), the `id` of that row is removed from the array.
+  
+  See also: [`visibleDetailRows`](#), and [`selectedTo`](#)
+
+### # sort-order
+- works in `api-mode` only
+- type: _Array_
+- default: `[]` _(empty array)_
+- description
+
+  The default sort order that Vuetable should use when requesting the data from server.
+
+### # multi-sort
+- works in `api-mode` only
+- type: _Boolean_
+- default: `false`
+- description
+
+  Enable multiple sort columns interaction.
+
+### # multi-sort-key
+- works in `api-mode` only
+- type: _String_
+- default: `alt`
+- possible values: `alt`, `ctrl`, `shift`, `meta`
+- description
+
+  The key to trigger sort colum adding/subtracting when multi-sort is enabled.
+
+### # per-page
+- works in `api-mode` only
+- type: _Number_
+- default: `10`
+- description
+
+  The number of data to be requested per page.
+
+### # css
+- type: _Object_
+- default: 
+  ```
+  {
+    tableClass: 'ui blue selectable celled stackable attached table',
+    loadingClass: 'loading',
+    ascendingIcon: 'blue chevron up icon',
+    descendingIcon: 'blue chevron down icon',
+    detailRowClass: 'vuetable-detail-row',
+    sortHandleIcon: 'grey sidebar icon'
+  }
+  ```
+- description
+
+  This is where you should override the CSS classes that Vuetable uses to render HTML table that should help you style the table
+  to your needs.
+
+  See also: [CSS Styling](#)
 
 ### # render-icon
 - type: _Function_
@@ -232,6 +230,19 @@
   }
   ```
 
+### # min-rows
+- type: _Number_
+- default: `0`
+- description
+
+  The minimum number of rows that should be displayed when rendering the table.
+  
+  If the number of row available is less than the number specified in `min-rows` prop, Vuetable will render empty table rows to 
+  satisfy that minimum rows.
+
+  > __Note__  
+  > The prop only works when `api-mode` is `false`.
+
 ### # row-class
 - type: _String_, _Function_
 - default: `''` _(empty string)_
@@ -242,27 +253,17 @@
   If `row-class` prop refers to a method, Vuetable will automatically call the given method on each row, passing the row data
   and row index to it. Vuetable will then use the returned string from the given method as CSS class for that row.
   
-### # sort-order
-- works in `api-mode` only
-- type: _Array_
-- default: `[]` _(empty array)_
-- description
-
-  The default sort order that Vuetable should use when requesting the data from server.
-
-### # track-by
+### # detail-row-component
 - type: _String_
-- default: `id`
+- default: `''` _(empty string)_
 - description
 
-  The key that uses to unqiuely identified each row in the data array to help track the state of detail row and checkbox 
-  features of Vuetable. This is necessary for the detail row and checkbox features to function correctly.
-  
-  For detail row feature, whenever the user click to expand the detail row, Vuetable will insert the `id` of that row into
-  its internal array (`visibleDetailRows`). And when that detail row is hidden, the `id` of that detail row is removed from
-  the array.
-  
-  For checkbox feature, when the user select (checked) a row, Vuetable will insert the `id` of the row into its internal 
-  array (`selectedTo`). And when that row is unselected (unchecked), the `id` of that row is removed from the array.
-  
-  See also: [`visibleDetailRows`](#), and [`selectedTo`](#)
+  A component name to be used as the content of detail row to be displayed underneath the current row.
+
+### # detail-row-transition
+- type: _String_
+- default: `''` _(empty string)_
+- description
+
+  The CSS class to apply to detail row during transition.
+

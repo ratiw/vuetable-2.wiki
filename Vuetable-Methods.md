@@ -1,22 +1,22 @@
 ## Vuetable - Methods
 
 - [normalizeFields](#-normalizeFields)
-- [setData](#-setData)
+- [setData](#-setdata)
 - [reload](#-reload)
 - [refresh](#-refresh)
-- [resetData](#-resetData)
+- [resetData](#-resetdata)
 - [transform](#-transform)
-- [gotoPreviousPage](#-gotoPreviousPage)
-- [gotoNextPage](#-gotoNextPage)
-- [gotoPage](#-gotoPage)
-- [changePage](#-changePage)
+- [gotoPreviousPage](#-gotopreviouspage)
+- [gotoNextPage](#-gotonextpage)
+- [gotoPage](#-gotopage)
+- [changePage](#-changepage)
 - [isVisibleDetailRow](#-isvisibledetailrow)
-- [showDetailRow](#-showDetailRow)
-- [hideDetailRow](#-hideDetailRow)
-- [toggleDetailRow](#-toggleDetailRow)
+- [showDetailRow](#-showdetailrow)
+- [hideDetailRow](#-hidedetailrow)
+- [toggleDetailRow](#-toggledetailrow)
 - [showField](#-showfield)
-- [hideField](#-hideField)
-- [toggleField](#-toggleField)
+- [hideField](#-hidefield)
+- [toggleField](#-togglefield)
 
 ### # normalizeFields
 - params: _none_
