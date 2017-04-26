@@ -1,5 +1,27 @@
 ## Vuetable - Properties
 
+- [api-mode](#api-mode)
+- [api-url](#api-url)
+- [append-params](#append-params)
+- [css](#css)
+- [data](#data)
+- [data-path](#data-path)
+- [detail-row-component](#detail-row-component)
+- [detail-row-transition](#detail-row-transition)
+- [fields](#fields)
+- [http-options](#http-options)
+- [load-on-start](#load-on-start)
+- [min-rows](#min-rows)
+- [multi-sort](#multi-sort)
+- [multi-sort-key](#multi-sort-key)
+- [pagination-path](#pagination-path)
+- [per-page](#per-page)
+- [query-params](#query-params)
+- [render-icon](#render-icon)
+- [row-class](#row-class)
+- [sort-order](#sort-order)
+- [track-by](#track-by)
+
 ### # api-mode
 - type: _Boolean_
 - default: `true`
