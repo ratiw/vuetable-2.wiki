@@ -1,5 +1,13 @@
 ## Vuetable - Data
 
+- [eventPrefix](#-eventprefix)
+- [tableFields](#-tablefields)
+- [tableData](#-tabledata)
+- [tablePagination](#-tablepagination)
+- [currentPage](#-currentpage)
+- [selectedTo](#-selectedto)
+- [visibleDetailRows](#-visibledetailrows)
+
 ### # eventPrefix
 - type: _String_
 - default: `vuetable:`

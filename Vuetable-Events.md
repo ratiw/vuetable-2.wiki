@@ -1,5 +1,63 @@
 ## Vuetable - Events
 
+- [vuetable:initialized](#-vuetable:initialized)
+- [vuetable:pagination-data](#-vuetable:pagination-data)
+- [vuetable:loading](#-vuetable:loading)
+- [vuetable:load-success](#-vuetable:load-success)
+- [vuetable:load-error](#-vuetable:load-error)
+- [vuetable:loaded](#-vuetable:loaded)
+- [vuetable:row-changed](#-vuetable:row-changed)
+- [vuetable:row-clicked](#-vuetable:row-clicked)
+- [vuetable:row-dblclicked](#-vuetable:row-dblclicked)
+- [vuetable:cell-clicked](#-vuetable:cell-clicked)
+- [vuetable:cell-dblclicked](#-vuetable:cell-dblclicked)
+- [vuetable:detail-row-clicked](#-vuetable:detail-row-clicked)
+- [vuetable:checkbox-toggled](#-vuetable:checkbox-toggled)
+- [vuetable:checkbox-toggled-all](#-vuetable:checkbox-toggled-all)
+- [vuetable:data-reset](#-vuetable:data-reset)
+
+### # vuetable:initialized
+- payload:
+  - tableFields: _Array_ -- the normalized fields definition
+- description
+
+  This event will be fired after the fields definition have been normalized during the `created` lifecycle hook.
+
+### # vuetable:pagination-data
+- payload:
+  - tablePagination: _Object_ -- pagination information
+- description
+
+  This event will be fired when the data has sucessfully been retrieved from the server and there is pagination information available.
+
+### # vuetable:loading
+- payload: _none_
+- description
+
+  This event will be fired before Vuetable starts to request the data from the server. This is useful for triggering the display of loading image.
+
+### # vuetable:load-success
+- payload:
+  - response: _Object_ -- the response returned from the server
+- description
+
+  This event will be fired when the data was successfully loaded from the server.
+
+### # vuetable:load-error
+- payload:
+  - response: _Object_ -- the response returned from the server
+- description
+
+  This event will be fired when up the data cannot be retrieved from the server or the server responses with an error.
+
+### # vuetable:loaded
+- payload: _none_
+- description
+
+  This event will be fired after Vuetable got response back from the server. This event does not indicate whether the request was successful or failed. It just indicates that the request is finished and it got the response back.
+
+  This is useful for ending/hiding the loading image.
+
 ### # vuetable:row-changed
 - payload:
   - dataItem: _Object_ -- the current data item
@@ -58,48 +116,6 @@
 - description
 
   This event will be fired when an area of detail row has been clicked.
-
-### # vuetable:loading
-- payload: _none_
-- description
-
-  This event will be fired before Vuetable starts to request the data from the server. This is useful for triggering the display of loading image.
-
-### # vuetable:load-success
-- payload:
-  - response: _Object_ -- the response returned from the server
-- description
-
-  This event will be fired when the data was successfully loaded from the server.
-
-### # vuetable:load-error
-- payload:
-  - response: _Object_ -- the response returned from the server
-- description
-
-  This event will be fired when up the data cannot be retrieved from the server or the server responses with an error.
-
-### # vuetable:loaded
-- payload: _none_
-- description
-
-  This event will be fired after Vuetable got response back from the server. This event does not indicate whether the request was successful or failed. It just indicates that the request is finished and it got the response back.
-
-  This is useful for ending/hiding the loading image.
-
-### # vuetable:pagination-data
-- payload:
-  - tablePagination: _Object_ -- pagination information
-- description
-
-  This event will be fired when the data has sucessfully been retrieved from the server and there is pagination information available.
-
-### # vuetable:initialized
-- payload:
-  - tableFields: _Array_ -- the normalized fields definition
-- description
-
-  This event will be fired after the fields definition have been normalized during the `created` lifecycle hook.
 
 ### # vuetable:checkbox-toggled
 - payload:
