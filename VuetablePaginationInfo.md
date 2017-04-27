@@ -1,7 +1,7 @@
 ## VuetablePaginationInfo - Properties
 
 ### Uses
-- VuetablePaginationInfoMixin
+- [VuetablePaginationInfoMixin](VuetablePaginationInfoMixin)
 
 ### Properties
 

@@ -3,14 +3,15 @@
 `VuetablePaginationDropdown` uses `VuetablePaginationMixin`, so all properties, computed properties, methods, and events in `VuetablePaginationMixin` are also available in this class.
 
 ### Uses
-- VuetablePaginationMixin
+- [VuetablePaginationMixin](VuetablePaginationMixin)
 
+### Properties
 #### # page-text
 - type: _String_
 - default: `Page`
 - description
 
-  aaa
+  The text to be displayed in the select page dropdown.
 
 ### Methods
 No additional methods
@@ -18,18 +19,13 @@ No additional methods
 ### Events
 
 #### # vuetable-pagination:change-page
-- type: _emit_
-- payload:
-  - page: _Number_
-- description:
-
-  aa
+See [VuetablePaginationMixin](VuetablePaginationMixin#-vuetable-pagination:change-page)
   
 #### # vuetable-pagination:pagination-data
 - type: _listen_
 - params:
-  - tablePagination: _Object_
+  - tablePagination: _Object_ -- pagination information
 - description:
 
-  aaa
+  This event will have pagination information in its payload that will be used for rendering of pagination component.
   

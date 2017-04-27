@@ -12,21 +12,26 @@
   ```
 - description:
 
-  aa
+  The `css` property holds most of the CSS classes that VuetablePaginationInfo uses in its template.
   
 #### # info-template
 - type: _String_
 - default: `Displaying {from} to {to} of {total} items`
 - description:
 
-  aa
+  The template string to be used to display the pagination information.
+
+  Available placeholders
+  - {from} the starting record number displayed
+  - {to} the ending record number displayed
+  - {total} the total number of records available
   
 #### # no-data-template
 - type: _Object_
 - default: `No relevant data`
 - description:
 
-  aa
+  The template string to be showned when there is no data to display.
 
 ### Data
 
@@ -34,6 +39,7 @@
 - type: _Object_
 - default: `null`
 
+  The pagination information received from Vuetable.
 
 ### Computed
 
@@ -41,23 +47,22 @@
 - params: _none_
 - return: _String_
 
-  aa
+  The actual pagination information to be displayed after replacing all the placeholders with corresponding values.
 
 ### Methods
 
 #### # setPaginationData
 - params:
-  - tablePagination: _Object_
+  - tablePagination: _Object_ -- pagination information
 - description
 
-  This method will set pagination data using the given parameter.  
+  Setting the `tablePagination` data to be used when rendering pagination component.
 
 #### # resetData
 - params: _none_
 - description
 
   This method will set `tablePagination` to null.
-
 
 ### Events
 
