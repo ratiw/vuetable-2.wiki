@@ -19,7 +19,7 @@ No additional methods
 ### Events
 
 #### # vuetable-pagination:change-page
-See [VuetablePaginationMixin](VuetablePaginationMixin#-vuetable-pagination:change-page)
+- See [VuetablePaginationMixin](VuetablePaginationMixin#-vuetable-paginationchange-page)
   
 #### # vuetable-pagination:pagination-data
 - type: _listen_
