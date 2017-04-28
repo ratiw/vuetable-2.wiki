@@ -14,7 +14,7 @@ Here is the default value of `query-params` property.
 {
   sort: 'sort',
   page: 'page',
-  perPage: 'per_page`
+  perPage: 'per_page'
 }
 ```
 
