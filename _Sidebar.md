@@ -9,7 +9,7 @@
 - [Sorting](Sorting)
 - [Overriding Default Query String](Overriding-Default-Query-String)
 - [Data Transformation](Data-Transformation)
-- [Pagination](#)
+- [Pagination](Pagination)
 - [Detail Row](Detail-Row)
 - [CSS Styling](#)
 - [Tutorial](https://github.com/ratiw/vuetable-2-tutorial/blob/master/doc/README.md)
