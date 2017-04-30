@@ -15,7 +15,7 @@ _Still A Work in Progress_
 - [Data Transformation](Data-Transformation)
 - [Pagination](Pagination)
 - [Detail Row](Detail-Row)
-- [CSS Styling](#)
+- [CSS Styling](CSS-Styling)
 - [Tutorial](https://github.com/ratiw/vuetable-2-tutorial/blob/master/doc/README.md)
 - [FAQ](FAQ)
 
