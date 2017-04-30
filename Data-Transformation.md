@@ -1,6 +1,6 @@
 # Data Transformation
 
-If the data you're working with is not in the default format of Vuetable, you can setup a `transform()` method, which accept response `data` as the argument, to transform it to the format that vuetable can work with.
+If the data you're working with is not in the default format that Vuetable uses, you can setup a `transform()` method, which accept response `data` as the argument, to transform it to the format that vuetable can work with.
 
 To setup the data transformation function, just create a `transform` method in your main Vue instance like so,
 
