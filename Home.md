@@ -14,7 +14,7 @@ _Still A Work in Progress_
 - [Overriding Default Query String](Overriding-Default-Query-String)
 - [Data Transformation](Data-Transformation)
 - [Pagination](#)
-- [Detail Row](#Detail-Row)
+- [Detail Row](Detail-Row)
 - [CSS Styling](#)
 - [Tutorial](https://github.com/ratiw/vuetable-2-tutorial/blob/master/doc/README.md)
 - [FAQ](FAQ)
