@@ -23,7 +23,7 @@ In order for Vuetable to do its task, it needs to work with a certain JSON data 
       "birthdate": "xxxx-xx-xx",
       "gender": "X",
       "group_id": 1,
-    }
+    },
       .
       .
       .
@@ -68,7 +68,7 @@ If you're familiar with [Laravel](https://laravel.com), you would know that Lara
       "birthdate": "xxxx-xx-xx",
       "gender": "X",
       "group_id": 1,
-    }
+    },
       .
       .
       .
