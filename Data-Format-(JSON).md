@@ -59,6 +59,8 @@ If you're familiar with [Laravel](https://laravel.com), you would know that Lara
   "per_page": 15,
   "current_page": 1,
   "last_page": 4,
+  "next_page_url": "...",
+  "prev_page_url": "...",
   "from": 1,
   "to": 15,
   "data": [
