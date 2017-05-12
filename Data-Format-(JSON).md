@@ -10,6 +10,8 @@ In order for Vuetable to do its task, it needs to work with a certain JSON data 
       "per_page": 15,
       "current_page": 1,
       "last_page": 4,
+      "next_page_url": "...",
+      "prev_page_url": "...",
       "from": 1,
       "to": 15,
     }
