@@ -250,9 +250,25 @@
 
   The CSS class name that will be applied to each table row. 
   
-  If `row-class` prop refers to a method, Vuetable will automatically call the given method on each row, passing the row data
-  and row index to it. Vuetable will then use the returned string from the given method as CSS class for that row.
+  If `row-class` prop refers to a method, Vuetable will automatically call the given method on each row, passing the row data and row index to it. Vuetable will then use the returned string from the given method as CSS class for that row.
   
+  Here is the example on using a method to return the row class for styling.
+  ```vue
+  <template>
+    <vuetable>
+      :row-class="onRowClass"
+    ></vuetable>
+  </template>
+  <script>
+    //..
+    methods: {
+      onRowClass (dataItem, index) {
+        return (dataItem.isOverdue) ? 'color-red' : 'color-white'
+      }
+    }
+  </script>
+  ```
+
 ### # detail-row-component
 - type: _String_
 - default: `''` _(empty string)_
