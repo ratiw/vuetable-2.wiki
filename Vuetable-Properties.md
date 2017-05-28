@@ -4,7 +4,9 @@
 - [api-url](#-api-url)
 - [fields](#-fields)
 - [data](#-data)
+- data-manager
 - [data-path](#-data-path)
+- data-total
 - [pagination-path](#-pagination-path)
 - [load-on-start](#-load-on-start)
 - [append-params](#-append-params)
@@ -55,11 +57,24 @@
   Array of field definition that Vuetable will be used to map to the data structure in order to render the table for presentation.
 
 ### # data
-- type: _Array_
+- type: _Array_ | _Object_
 - default: `null`
 - description
 
   The data that Vuetable will be used to render the table when `api-mode` is set to `false`.
+
+  __New in v1.7__  
+  You can utilize the pagination functionality of Vuetable if the `data` you supplied is an object that has data structure as described in [Data Format](https://github.com/ratiw/vuetable-2/wiki/Data-Format-(JSON)).
+
+  > __Note__  
+  > The prop only works when `api-mode` is `false`.
+
+### # data-manager (v1.7)
+- type: _Function_
+- default: `null`
+- description
+
+  [TODO]
 
   > __Note__  
   > The prop only works when `api-mode` is `false`.
@@ -73,6 +88,16 @@
   The path inside the data structure that actually contains the data. If the data is at the root of the structure, set 
   this prop to empty string, e.g. `data-path=""`.
   
+### # data-total (v1.7)
+- type: _Number_
+- default:
+- description
+
+  [TODO]
+
+  > __Note__  
+  > The prop only works when `api-mode` is `false`.
+
 ### # pagination-path 
 - works in `api-mode` only
 - type: _String_
