@@ -2,6 +2,8 @@
 
 _Still A Work in Progress_ 
 
+You should use the [docsify version](https://ratiw.github.io/vuetable-2/#/) instead.
+
 ### Table of Contents
 
 ### Vuetable
